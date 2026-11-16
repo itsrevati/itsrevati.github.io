@@ -1,0 +1,67 @@
+/* ==========================================================
+   Revati's site: shared styles
+   Brand tokens live here. Change a colour once and it changes
+   everywhere that uses the variable. See BRAND_BRIEF.md.
+   ========================================================== */
+
+@font-face {
+  font-family: 'Revati Hand';
+  src: url('../fonts/revati-hand.woff2') format('woff2');
+  font-display: swap;
+}
+
+:root {
+  /* type */
+  --hand: 'Revati Hand', 'Gochi Hand', cursive;   /* headings, labels, anything "hand-lettered" */
+  --body: 'Lora', Georgia, serif;                  /* everything you read */
+
+  /* palette */
+  --ink: #1F2A20;          /* text and outlines */
+  --muted: #4A564B;        /* captions, secondary text */
+  --red: #E8492F;
+  --red-text: #D9381E;
+  --sun: #F6C324;
+  --cobalt: #2B5FD9;
+  --hot-pink: #FF2D87;     /* decoration only: underlines, flashlight, fills (too bright for text) */
+  --deep-pink: #C42E72;    /* pink text and headings */
+  --leaf: #6CC24A;
+  --deep-green: #2E7D32;   /* links, green text */
+  --butter: #FFF3C4;
+  --blush: #FFE1EE;
+  --sky: #DCE7FF;
+  --mint: #DDF2D6;
+}
+
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: #FFFFFF; color: var(--ink); font-family: var(--body); }
+
+a { color: var(--deep-green); }
+a:hover { color: #1B5E20; }
+a:focus-visible, input:focus-visible { outline: 3px solid var(--hot-pink); outline-offset: 3px; border-radius: 4px; }
+
+/* hand-drawn wavy underline used for links in the handwriting font */
+.wavy {
+  text-decoration: underline;
+  text-decoration-style: wavy;
+  text-decoration-color: var(--hot-pink);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 6px;
+}
+
+/* gentle bobbing for doodles. Uses `translate` so it never fights a rotate() on the same element */
+.float  { animation: float 6s ease-in-out infinite; }
+.float2 { animation: float 7.5s ease-in-out -2s infinite; }
+.float3 { animation: float 9s ease-in-out -4s infinite; }
+@keyframes float { 0%, 100% { translate: 0 0; } 50% { translate: 0 -9px; } }
+
+/* the homepage hides the real cursor while the flashlight is on */
+.nocursor, .nocursor * { cursor: none !important; }
+
+/* doodles drift with the mouse (see site.js); smooth it a little */
+[data-depth] { transition: transform 0.25s ease-out; will-change: transform; }
+
+@media (prefers-reduced-motion: reduce) {
+  .float, .float2, .float3, .spin { animation: none !important; }
+  [data-depth] { transition: none; }
+}
