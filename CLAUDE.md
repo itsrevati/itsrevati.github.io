@@ -40,9 +40,9 @@ assets/img/           portrait, favicon; put Revati's icon drawings in assets/im
 
 ## Design rules to protect
 
-- White background; colour from drawings, headings and soft blobs. No boxes or frames, no plain sans-serif fonts, no stock icons or icon libraries.
+- Pixel-art backgrounds, one per page (`assets/img/bg-home.png` etc., set in `site.css` under `.bg-home` …). They're drawn to avoid each page's text, so if a page's layout changes a lot (new sections, much longer copy), ask Revati whether to regenerate that page's background with Claude on claude.ai. Colour otherwise comes from drawings, headings and soft blobs. No boxes or frames, no plain sans-serif fonts, no stock icons or icon libraries.
 - Body text is always ink `#1F2A20`. Hot pink, sunflower and leaf green are for shapes, never text.
-- Headings in `var(--hand)`, lowercase. Reading text in `var(--body)` (Lora).
+- Headings in `var(--hand)`, lowercase. Reading text in `var(--body)` (Bricolage Grotesque).
 - Keep it accessible: real `<a>` and `<button>`, alt text on images, `aria-hidden="true"` on decorative SVGs, visible focus, readable on a phone.
 - Respect `prefers-reduced-motion` (already handled in `site.css`).
 

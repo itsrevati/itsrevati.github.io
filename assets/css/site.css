@@ -13,7 +13,7 @@
 :root {
   /* type */
   --hand: 'Revati Hand', 'Gochi Hand', cursive;   /* headings, labels, anything "hand-lettered" */
-  --body: 'Lora', Georgia, serif;                  /* everything you read */
+  --body: 'Bricolage Grotesque', system-ui, sans-serif;   /* everything you read */
 
   /* palette */
   --ink: #1F2A20;          /* text and outlines */
@@ -65,3 +65,15 @@ a:focus-visible, input:focus-visible { outline: 3px solid var(--hot-pink); outli
   .float, .float2, .float3, .spin { animation: none !important; }
   [data-depth] { transition: none; }
 }
+
+/* ---------- pixel backgrounds (option E) ----------
+   A dithered lavender → butter gradient with soft pixel tiles, one image per page.
+   `cover` keeps the pixels square and fills the whole page on any screen size.
+   Regenerate with the scripts in Claude's workspace, or ask Claude for new ones. */
+.page { background-color: #E6DEFA; background-position: center top; background-size: cover; background-repeat: no-repeat; image-rendering: pixelated; }
+.bg-home   { background-image: url('../img/bg-home.png'); }
+.bg-work   { background-image: url('../img/bg-work.png'); }
+.bg-person { background-image: url('../img/bg-person.png'); }
+.bg-world  { background-image: url('../img/bg-world.png'); }
+/* keep photos and drawings smooth even though the background is pixelated */
+.page img { image-rendering: auto; }

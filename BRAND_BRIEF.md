@@ -1,6 +1,6 @@
 # Brand brief: Revati's personal website
 
-**Feel in one line:** a sunlit bookshop crossed with a zine. Solarpunk (nature meets technology), hand-drawn, bright colour on a clean white page. Warm and composed, never generic.
+**Feel in one line:** a sunlit bookshop crossed with a zine. Solarpunk (nature meets technology), hand-drawn, bright colour on a soft pixel-art background. Warm and composed, never generic.
 
 **Who it's for:** people in AI policy, public AI and AI philanthropy who might hire Revati. They should leave thinking she's unusually interesting and has a lot to offer.
 
@@ -27,7 +27,8 @@ All colours are CSS variables in `assets/css/site.css`.
 | Soft fills | Mint | `#DDF2D6` | `--mint` | Green blobs |
 
 **Rules**
-- Background is clean white. Colour comes from the drawings, headings and soft blobs, not big coloured panels.
+- Background: a dithered pixel gradient from lavender `#E6DEFA` at the top to butter `#FFF2C2` at the bottom, with pixel-art shapes in the margins: angular shards, ink splats and banded brush smears, in soft lilac, blue, cyan, pink and yellow. Each page has its own background image (`assets/img/bg-*.png`), drawn so the shapes stay off that page's text.
+- Colour beyond that comes from the drawings, headings and soft blobs, not big coloured panels.
 - More colour is better, but body text is always ink. Every colour gets used; none is "the" brand colour.
 - Each page has a colour: the work = cobalt, the person = deep pink, the world = deep green, say hello = red.
 - Contrast: body text must pass 4.5:1 on white. Sunflower, hot pink and leaf green fail that: use them for shapes and lines, never text.
@@ -37,7 +38,7 @@ All colours are CSS variables in `assets/css/site.css`.
 | Use | Font | Variable |
 |---|---|---|
 | Headings, labels, nav, numbers, anything "hand-lettered" | **Revati Hand**, Revati's own handwriting (`assets/fonts/revati-hand.woff2`) | `--hand` |
-| Everything you read: paragraphs, lists | **Lora** (Google Fonts) | `--body` |
+| Everything you read: paragraphs, lists | **Bricolage Grotesque** (Google Fonts): modern, characterful, not clinical | `--body` |
 
 - Headings are **lowercase** ("the work", "say hello"). Capitals only for names and emphasis.
 - Revati Hand is missing these characters: → – ( ) & + % $ / - · @. They fall back to Gochi Hand automatically. To add them, redraw in Calligraphr, rebuild, convert to woff2 and replace the font file.
